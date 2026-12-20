@@ -7,8 +7,8 @@
 SELECT
     bookings.id AS booking_id,
     users.name AS attendee_name,
-    events.id as event_id ,
-    events.title as event_title,
+    events.id AS event_id ,
+    events.title AS event_title,
     bookings.tickets_booked,
     bookings.total_price,
     bookings.status
@@ -72,5 +72,3 @@ GROUP BY events.id, events.title
 HAVING COUNT(bookings.id) > 2
 
 ORDER BY revenue DESC, event_id ASC;
-
-
