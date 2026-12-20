@@ -6,7 +6,7 @@
 
 SELECT
     bookings.id AS booking_id,
-    users.name AS user_name,
+    users.name AS attendee_name,
     events.id as event_id ,
     events.title as event_title,
     bookings.tickets_booked,
